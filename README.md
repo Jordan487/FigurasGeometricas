@@ -1,21 +1,31 @@
-# Proyecto en C# - Menú de Opciones
+# 🟦 Proyecto en C# – Figuras Geométricas (Área y Perímetro)
 
-Este proyecto consiste en un programa en C# que permite al usuario elegir diferentes operaciones mediante un menú interactivo. El programa utiliza estructuras como switch, métodos personalizados y manejo básico de entrada de datos.
+Este proyecto consiste en la creación de dos clases en C# que representan figuras geométricas.  
+Cada clase encapsula sus atributos (datos primitivos) y contiene métodos para calcular el *área* y el *perímetro*.
 
-## 📘 Contenido del proyecto
-- Uso de estructuras de control (switch, while, do-while).
-- Implementación de métodos para realizar operaciones como suma o resta.
-- Menú interactivo para ejecutar diferentes funciones.
-- Ejemplo de encapsulamiento mediante una clase personalizada.
+---
 
-## 🚀 Cómo ejecutar
-1. Abrir el proyecto en *Visual Studio* o *VS Code*.
-2. Compilar usando el botón *Run* o presionar Ctrl + F5.
-3. Seguir las instrucciones del menú en consola.
+## 📘 Figuras implementadas
+### ✔️ Clase Cuadrado
+- Atributo privado: lado (double)
+- Métodos:
+  - CalcularArea()
+  - CalcularPerimetro()
 
-## 🧩 Requisitos
-- .NET SDK instalado.
-- Editor compatible con C# (VS, VS Code, Rider).
+### ✔️ Clase Circulo
+- Atributo privado: radio (double)
+- Métodos:
+  - CalcularArea()
+  - CalcularPerimetro()
 
-## 👤 Autor
-Jordan  
+Además, el proyecto incluye un *menú en consola* para que el usuario ingrese los datos y vea los resultados.
+
+---
+
+## 🧩 Funciones del Programa
+- Ingresar el lado del cuadrado y obtener:
+  - Área ✔️
+  - Perímetro ✔️
+- Ingresar el radio del círculo y obtener:
+  - Área ✔️
+  - Perímetro ✔️
